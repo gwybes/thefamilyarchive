@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Family Archive Kiosk</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+<!--Refreshes index.html after 180 seconds-->
+  <meta http-equiv="refresh" content="180;url=index.html">
+<!--Creates 1s fade-in animation-->
+  <style>
+    body {
+        animation: fadeInAnimation ease 1s;
+        animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+    }
+    @keyframes fadeInAnimation {
+        0% {
+            opacity: 0;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <h1>Peggy's Archive</h1>
+        </div>
+    </header>
+    <main>
+        <div class="vignette"></div>
+        <div class="container">
+            <br><br><br><div class="col" style="justify-content: center;">
+                <a href="photos.html" class="button">Photos</a>
+                <a id="invisible" class="button"></a>
+                <a href="interview.html" class="button">Interview</a>
+                <a id="invisible" class="button"></a>
+                <a href="writing.html" class="button">Recipes</a>
+            </div><br><br>
+            <div class="row">
+                <img src="images/peggy.png" alt="Black and white portrait of Peggy, age unknown. She has short, light-colored hair and is wearing a dark turtleneck and necklace with a small circular pendant. She is looking slightly to the right of the camera." style="height: 35vh; width: auto; padding: 5px;">
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="row">
+                <a href="resources.html" class="button">Resources</a>
+                <a id="invisible" class="button"></a>
+                <a href="about.html" class="button">About</a>
+            </div>
+            <div class="row">
+                <p>Made by Gwyneth Bessey</p>
+            </div>
+        </div>
+    </footer>
+</body>

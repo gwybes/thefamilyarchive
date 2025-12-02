@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Family Archive Kiosk</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+<!--Refreshes index.html after 180 seconds-->
+  <meta http-equiv="refresh" content="180;url=index.html">
+<!--Creates 1s fade-in animation-->
+  <style>
+    body {
+        animation: fadeInAnimation ease 1s;
+        animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+    }
+    @keyframes fadeInAnimation {
+        0% {
+            opacity: 0;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <h1>Recipes</h1>
+        </div><br>
+    </header>
+    <main>
+        <div class="vignette"></div>
+        <div class="container">
+            <div class="row" id="left">
+                <br><br><br>
+                <div class="row">
+                    <a href="peggy.html" class="button">Peggy</a>
+                </div>
+                <div class="row">
+                    <a href="photos.html" class="button">Photos</a>
+                </div>
+                <div class="row">
+                    <a href="interview.html" class="button">Interview</a>
+                </div>
+                <div class="row">
+                    <a href="writing.html" class="button">Recipes</a>
+                </div>
+            </div>
+            <div class="col">
+                <div class="col">
+                <p id="about">
+                    Chicken Cacciatore: Makes 10 servings.<br>
+                    Ingredients:<br>
+                    - 5 pounds boneless skinless chicken pieces (use thighs and breasts)<br>
+                    - 1/4 cup vegetable oil<br>
+                    - 1 cup minced onions<br>
+                    - 3/4 cup minced green pepper<br>
+                    - 4 cloves garlic, minced<br>
+                    - 1 can (1 pound, 13 ounces) tomatoes<br>
+                    - 1 can (8 ounces) tomato sauce<br>
+                    - 1/2 cup Chianti wine<br>
+                    - 1 teaspoon salt<br>
+                    - 1/2 teaspoon pepper<br>
+                    - 1/2 teaspoon ground allspice<br>
+                    - 2 bay leaves<br>
+                    - 1/2 teaspoon thyme<br>
+                    - Dash of ground red pepper<br><br>
+                    In a large skillet, brown chicken. Add onions, green peppers, and garlic; brown lightly. Add remaining ingredients and simmer uncovered for 30 to 40 minutes, or until chicken is tender. To cook the chicken in a crock pot or a slow cooker: Place the browned chicken, onions, green peppers and garlic into the crock pot; add remaining ingredients. Cook on low for about 8 hours or on high for 4 hours.<br>
+                    This is one of Peggy's many signature recipes.
+                </p>
+            </div>
+            <div class="row" id="right">
+                <br><br><br>
+                <div class="row">
+                    <a href="archiving.html" class="button">Archiving</a>
+                </div>
+                <div class="row">
+                    <a href="importance.html" class="button">Importance</a>
+                </div>
+                <div class="row">
+                    <a href="materials.html" class="button">Materials</a>
+                </div>
+                <div class="row">
+                    <a href="howto.html" class="button">How To</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>

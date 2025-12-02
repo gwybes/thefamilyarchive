@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Family Archive Kiosk</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+<!--Refreshes index.html after 180 seconds-->
+  <meta http-equiv="refresh" content="180;url=index.html">
+<!--Creates 1s fade-in animation-->
+  <style>
+    body {
+        animation: fadeInAnimation ease 1s;
+        animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+    }
+    @keyframes fadeInAnimation {
+        0% {
+            opacity: 0;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <h1>How To Create Your Own Archive</h1>
+        </div><br>
+    </header>
+    <main>
+        <div class="vignette"></div>
+        <div class="container">
+            <div class="col">
+                <p>By UDC Library</p>
+                <p>By Book Bunk</p>
+            </div>
+            <div class="col">
+                <img src="images/qrudc.png" alt="QR code" style="height: 40vh; width: auto;">
+                <img src="images/qrbb.png" alt="QR code" style="height: 40vh; width: auto;">
+            </div>
+            <div class="col" style="padding: 2.5vw;">
+                <p>A video presentation that comprehensively covers the ins and outs of archiving. The presenter concludes with an example of their own archive.</p>
+                <p>A video exploring the tools used for archiving, how to use them, and how to create your own personal archive. Viewers learn about digitizing their own materials to create an archive.</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="row">
+                <a href="archiving.html" class="button">Back</a>
+                <a id="invisible" class="button"></a>
+                <a href="resources.html" class="button">Resources</a>
+                <a id="invisible" class="button"></a>
+                <a href="about.html" class="button">About</a>
+            </div>
+            <div class="row">
+                <p>Made by Gwyneth Bessey</p>
+            </div>
+        </div>
+    </footer>
+</body>

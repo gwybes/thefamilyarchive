@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Family Archive Kiosk</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+<!--Refreshes index.html after 180 seconds-->
+  <meta http-equiv="refresh" content="180;url=index.html">
+<!--Creates 1s fade-in animation-->
+  <style>
+    body {
+        animation: fadeInAnimation ease 1s;
+        animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+    }
+    @keyframes fadeInAnimation {
+        0% {
+            opacity: 0;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <h1>About</h1>
+        </div>
+    </header>
+    <main>
+        <div class="vignette"></div>
+        <div class="container">
+            <div class="col">
+                <p id="about">
+                    The story of my late grandmother was one that my family did not discuss, but I knew it was a story my mom always wanted to tell. In the fall of 2024, I had the idea to help my mom tell this story, and have been writing and researching to uncover Peggy's life and tell her story ever since.
+                </p>
+            </div>
+            <div class="col">
+                <img src="images/brackenridge.jpeg" alt="Gwyneth Bessey presenting related research at the Brackenridge Fellowship Seminar in the summer of 2025." style="width: 25vw; height: auto; padding: 5px;" id="half">
+            </div>
+            <div class="col">
+                <p id="about">
+                    <br>This kiosk is only a portion of an ongoing project, created in the course ENGCMP 1130 Projects in Digital Composition, taught by Dr. Stephen Quigley. If you would like to learn more about where the project is headed, feel free to reach out to me at gkb15@pitt.edu.
+                </p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="row">
+                <a href="index.html" class="button">Home</a>
+                <a id="invisible" class="button"></a>
+                <a href="resources.html" class="button">Resources</a>
+                <a id="invisible" class="button"></a>
+                <a href="about.html" class="button">About</a>
+            </div>
+            <div class="row">
+                <p>Made by Gwyneth Bessey</p>
+            </div>
+        </div>
+    </footer>
+</body>

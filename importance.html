@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Family Archive Kiosk</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+<!--Refreshes index.html after 180 seconds-->
+  <meta http-equiv="refresh" content="180;url=index.html">
+<!--Creates 1s fade-in animation-->
+  <style>
+    body {
+        animation: fadeInAnimation ease 1s;
+        animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+    }
+    @keyframes fadeInAnimation {
+        0% {
+            opacity: 0;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <h1>The Importance of Archiving</h1>
+        </div><br>
+    </header>
+    <main>
+        <div class="vignette"></div>
+        <div class="container">
+            <div class="row" id="left">
+                <br><br><br>
+                <div class="row">
+                    <a href="peggy.html" class="button">Peggy</a>
+                </div>
+                <div class="row">
+                    <a href="photos.html" class="button">Photos</a>
+                </div>
+                <div class="row">
+                    <a href="interview.html" class="button">Interview</a>
+                </div>
+                <div class="row">
+                    <a href="writing.html" class="button">Recipes</a>
+                </div>
+            </div>
+            <div class="col">
+                <div class="col">
+                <p id="about">
+                    To begin the endeavor of retelling a life we have lost so much of, I turned to "Venus in Two Acts" by Saidiya Hartman, an essay about an emblematic figure of enslaved women and the archive of Atlantic Slave Trade. While this project us not tackling something so devastating and targeted as American slavery, domestic violence afflicts at least half of women in the United States alone.<br>
+                    In "Venus in Two Acts," Hartman employs what she coins as “critical fabulation,” which is the act of reconstructing lives whose narration would otherwise be another act of violence, only describing the means by which they left this world or were harmed by it. By telling their stories, she aims to sustain "the incomplete project of freedom" and commune our lives with those of the dead, which will always be intertwined.<br>
+                    There is a lack of empathy for those who come forward about domestic violence, their stories ignored or even pushed down. Archiving, preserving, and documenting the lives of the “subaltern, dispossessed, and the enslaved” is in itself, an act of resistance. It is pushing back against the systems that have historically worked to sustain violence and bigotry and exceptional social, cultural, and financial wealth for a select few. To highlight lives that are traditionally ignored or looked down upon is to disrupt these harmful machinations of our society and pave the way for a future that not only acknowledges its destructive past, but that is making consistent, active efforts to create a just and equitable world by working with the subaltern and dispossessed instead of against them.
+                </p>
+            </div>
+            <div class="row" id="right">
+                <br><br><br>
+                <div class="row">
+                    <a href="archiving.html" class="button">Archiving</a>
+                </div>
+                <div class="row">
+                    <a href="importance.html" class="button">Importance</a>
+                </div>
+                <div class="row">
+                    <a href="materials.html" class="button">Materials</a>
+                </div>
+                <div class="row">
+                    <a href="howto.html" class="button">How To</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="row">
+                <a href="resources.html" class="button">Resources</a>
+                <a id="invisible" class="button"></a>
+                <a href="about.html" class="button">About</a>
+            </div>
+            <div class="row">
+                <p>Made by Gwyneth Bessey</p>
+            </div>
+        </div>
+    </footer>
+</body>

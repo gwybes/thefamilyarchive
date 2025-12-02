@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Family Archive Kiosk</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+<!--Refreshes index.html after 180 seconds-->
+  <meta http-equiv="refresh" content="180;url=index.html">
+<!--Creates 1s fade-in animation-->
+  <style>
+    body {
+        animation: fadeInAnimation ease 1s;
+        animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+    }
+    @keyframes fadeInAnimation {
+        0% {
+            opacity: 0;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <h1>Interview and Recipes</h1>
+        </div><br>
+    </header>
+    <main>
+        <div class="vignette"></div>
+        <div class="container">
+            <div class="row" id="left">
+                <br><br><br>
+                <div class="row">
+                    <a href="peggy.html" class="button">Peggy</a>
+                </div>
+                <div class="row">
+                    <a href="photos.html" class="button">Photos</a>
+                </div>
+                <div class="row">
+                    <a href="interview.html" class="button">Interview</a>
+                </div>
+                <div class="row">
+                    <a href="writing.html" class="button">Recipes</a>
+                </div>
+            </div>
+            <div class="col">
+                <p id="about">
+                    "<strong>I know that she would love her life.</strong>"
+                </p>
+            </div>
+            <div class="col">
+                <p id="about">
+                    In the summer of 2025, I interviewed Sally Embry, Peggy's best friend and sister-in-law. The interview lasted around two hours and was not recorded. Below are a few quotes from Sally regarding Peggy, as a person, as a mother, as a friend, and as someone Sally lost touch with in the few years before her murder.
+                </p>
+            </div>
+            <div class="col">
+                <p id="about">
+                    "<strong>The Peggy that I remember and I ran around with, she was a good mom.</strong>"
+                </p>
+            </div>
+            <div class="col">
+                <p id="about">
+                    "<strong>If this is a boy, I’m going to have to steal your daughter</strong>," Peggy said to Sally as she was pregnant with her third child. At the birth of Sally's daughter, Peggy said, "<strong>I'm just so jealous, I'm just so jealous.</strong>"
+                </p>
+            </div>
+             <div class="col">
+                <p id="about">
+                    "<strong>When she would get dressed [up], she was stunning. She knew how to pick out clothes. And her favorite color was purple—a deep, deep, purple. And she looked stunning in it.</strong>"
+                </p>
+            </div>
+            <div class="row" id="right">
+                <br><br><br>
+                <div class="row">
+                    <a href="archiving.html" class="button">Archiving</a>
+                </div>
+                <div class="row">
+                    <a href="importance.html" class="button">Importance</a>
+                </div>
+                <div class="row">
+                    <a href="materials.html" class="button">Materials</a>
+                </div>
+                <div class="row">
+                    <a href="howto.html" class="button">How To</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="row">
+                <a href="resources.html" class="button">Resources</a>
+                <a id="invisible" class="button"></a>
+                <a href="about.html" class="button">About</a>
+            </div>
+            <div class="row">
+                <p>Made by Gwyneth Bessey</p>
+            </div>
+        </div>
+    </footer>
+</body>

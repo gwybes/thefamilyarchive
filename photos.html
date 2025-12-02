@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Family Archive Kiosk</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+<!--Refreshes index.html after 180 seconds-->
+  <meta http-equiv="refresh" content="180;url=index.html">
+<!--Creates 1s fade-in animation-->
+  <style>
+    body {
+        animation: fadeInAnimation ease 1s;
+        animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+    }
+    @keyframes fadeInAnimation {
+        0% {
+            opacity: 0;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <h1>Photos</h1>
+        </div><br>
+    </header>
+    <main>
+        <div class="vignette"></div>
+        <div class="container">
+            <div class="row" id="left">
+                <br><br><br>
+                <div class="row">
+                    <a href="peggy.html" class="button">Peggy</a>
+                </div>
+                <div class="row">
+                    <a href="photos.html" class="button">Photos</a>
+                </div>
+                <div class="row">
+                    <a href="interview.html" class="button">Interview</a>
+                </div>
+                <div class="row">
+                    <a href="writing.html" class="button">Recipes</a>
+                </div>
+            </div>
+            <div class="col">
+                <br><br>
+                <div class="slideshow-container" id="middle">
+                    <div class="mySlides fade">
+                        <img src="images/family1.png" style="width:100%">
+                        <div class="text">A young Peggy with her parents (left) and brother (right).</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <img src="images/peggybike.png" style="width:100%">
+                        <div class="text">Peggy as a teenage girl riding a bike.</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <img src="images/family2.png" style="width:100%">
+                        <div class="text">Peggy, her husband Mike, and their three children.</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <img src="images/family3.png" style="width:100%">
+                        <div class="text">Peggy, her husband Mike, and their three children.</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <img src="images/seanxmike.png" style="width:100%">
+                        <div class="text">From left to right, Peggy's second-oldest and oldest children, Sean and Mike.</div>
+                    </div>
+                    <div class="mySlides fade">
+                        <img src="images/momxwarlock.png" style="width:100%">
+                        <div class="text">Peggy's only daughter, Cynthia, with Mike's dog, Warlock.</div>
+                    </div>
+                    <a class="prev" onclick="plusSlides(-1)">❮</a>
+                    <a class="next" onclick="plusSlides(1)">❯</a>
+                </div>
+                <br>
+            </div>
+            <div class="row" id="right">
+                <br><br><br>
+                <div class="row">
+                    <a href="archiving.html" class="button">Archiving</a>
+                </div>
+                <div class="row">
+                    <a href="importance.html" class="button">Importance</a>
+                </div>
+                <div class="row">
+                    <a href="materials.html" class="button">Materials</a>
+                </div>
+                <div class="row">
+                    <a href="howto.html" class="button">How To</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="row">
+                <a href="resources.html" class="button">Resources</a>
+                <a id="invisible" class="button"></a>
+                <a href="about.html" class="button">About</a>
+            </div>
+            <div class="row">
+                <p>Made by Gwyneth Bessey</p>
+            </div>
+        </div>
+    </footer>
+</body>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Family Archive Kiosk</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+<!--Refreshes index.html after 180 seconds-->
+  <meta http-equiv="refresh" content="180;url=index.html">
+<!--Creates 1s fade-in animation-->
+  <style>
+    body {
+        animation: fadeInAnimation ease 1s;
+        animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+    }
+    @keyframes fadeInAnimation {
+        0% {
+            opacity: 0;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <div id="overlay" onclick="off()">
+        <div id="text">
+            The Family Archive<br>
+            <p style="font-size: 20px;">Touch Anywhere to Begin</p>
+        </div>
+    </div>
+    <header>
+        <div class="header">
+            <h1>The Family Archive</h1>
+        </div>
+    </header>
+    <main>
+        <div class="vignette"></div>
+        <div class="container">
+            <div class="col">
+                <h3 id="half">Who is Peggy?</h3>
+                <h3 id="half">What is archiving?</h3>
+            </div>
+            <div class="col">
+                <a href="peggy.html" class="button">Learn More</a>
+                <a href="archiving.html" class="button">Learn More</a>
+            </div><br>
+            <div class="col">
+                <p style="text-align:left;" id="half">Peggy Eileen Embry (née Talley) was a mother of three when she was murdered in 1978. Her best friend and sister-in-law, Sally, would describe her as strong, stunning, and smart. She loved children, babysitting when she wasn't taking care of her own, and she loved to cook. Her kids would tell a different story.</p>
+                <p style="text-align:left;" id="half">Archiving is the act of preserving documentation and historical materials for later reference. An unimaginable number of instances of domestic violence go unreported each year do to discouragement and stigma from friends, family, and law enforcement. Preserving the stories of victims, therefore, is an act of advocacy.</p>
+            </div>
+            <div class="col">
+                <h4>Twenty percent of homicide victims in the United States are killed by their partner every year. Almost half of all women nationally have reported experiencing physical/sexual violence and/or stalking by an intimate partner in their lifetime, and those are only the women who have been brave enough to report these crimes.</h4>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="row">
+                <a href="resources.html" class="button">Resources</a>
+                <a id="invisible" class="button"></a>
+                <a href="about.html" class="button">About</a>
+            </div>
+            <div class="row">
+                <p>Made by Gwyneth Bessey</p>
+            </div>
+        </div>
+    </footer>
+</body>

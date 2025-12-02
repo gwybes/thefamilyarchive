@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Family Archive Kiosk</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+<!--Refreshes index.html after 180 seconds-->
+  <meta http-equiv="refresh" content="180;url=index.html">
+<!--Creates 1s fade-in animation-->
+  <style>
+    body {
+        animation: fadeInAnimation ease 1s;
+        animation-iteration-count: 1;
+        animation-fill-mode: forwards;
+    }
+    @keyframes fadeInAnimation {
+        0% {
+            opacity: 0;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <h1>Domestic Violence Resources</h1>
+        </div>
+    </header>
+    <main>
+        <div class="vignette"></div>
+        <div class="container">
+            <div class="col">
+                <h3 id="half">National Resources</h3>
+                <h3 id="half">Pittsburgh Resources</h3>
+            </div>
+            <div class="col">
+                <a href="https://www.thehotline.org">
+                    <img src="images/qr.png" alt="QR code" style="height: 40vh; width: auto;">
+                </a>
+                <a href="https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety/Health-and-Safety-Resources/Domestic-Violence-Resource-Guide">
+                    <img src="images/qrpgh.png" alt="QR code" style="height: 40vh; width: auto;">
+                </a>
+            </div>
+            <div class="col">
+                <p>National hotline: 800.799.SAFE (7233)<br><a href="https://www.thehotline.org">www.thehotline.org</a></p>
+                <p>Pittsburgh's Women's Center & Shelter Hotline: 412-687-8005<br><a href="https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety/Health-and-Safety-Resources/Domestic-Violence-Resource-Guide">www.pittsburghpa.gov</a></p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="row">
+                <a href="index.html" class="button">Home</a>
+                <a id="invisible" class="button"></a>
+                <a href="resources.html" class="button">Resources</a>
+                <a id="invisible" class="button"></a>
+                <a href="about.html" class="button">About</a>
+            </div>
+            <div class="row">
+                <p>Made by Gwyneth Bessey</p>
+            </div>
+        </div>
+    </footer>
+</body>
